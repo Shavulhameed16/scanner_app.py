@@ -1,0 +1,5 @@
+Save the code as scanner_app.py.
+
+Install the dependency: pip install customtkinter.
+
+Run it: python scanner_app.py
